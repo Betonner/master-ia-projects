@@ -1,0 +1,11 @@
+instance,version,status,solution,Z (solver),Z (schedule),lower bound,gap (%),build (s),solve (s),sessions
+I01,reduced,Optimal,optimal,0.0,0,,0.0,0.51,3.24,58
+I02,reduced,Optimal,optimal,0.0,0,,0.0,0.57,4.94,77
+I03,reduced,Optimal,feasible,40.0,40,0.0,,0.83,298.83,71
+I04,reduced,Optimal,optimal,215.0,215,,0.0,0.72,30.34,107
+I05,reduced,Optimal,feasible,140.0,140,0.0,,0.81,298.92,89
+I06,reduced,Optimal,feasible,565.0,565,40.0,1313.0,1.91,298.45,178
+I07,reduced,Optimal,feasible,185.0,185,0.0,,4.05,290.27,203
+I08,reduced,Optimal,feasible,2595.0,2595,1562.68,66.0,5.83,293.2,196
+I09,reduced,Optimal,feasible,1640.0,1640,360.213,355.0,4.26,340.81,267
+I10,reduced,Optimal,feasible,4630.0,4630,0.0,,9.17,312.94,367
